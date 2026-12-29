@@ -1,0 +1,11 @@
+manufacturer,brandName,genericName,packSize,ptr,ptc,status,schedule
+GlaxoSmithKline (GSK),Augmentin 625 Duo,Amoxycillin 500mg + Clavulanic Acid 125mg,Strip of 10 Tablets,158.40,223.17,In Stock,Schedule H
+Alkem Laboratories,Pan-D Capsule PR,Pantoprazole 40mg + Domperidone 30mg SR,Strip of 15 Capsules,146.50,204.00,In Stock,Schedule H
+Aristo Pharmaceuticals,Monocef 1g Injection,Ceftriaxone Sodium IP 1000mg (IV/IM),1 Vial + 10ml Sterile Water,48.20,67.59,In Stock,Schedule H1
+Micro Labs Ltd,Dolo-650,Paracetamol IP 650mg,Strip of 15 Tablets,24.10,33.76,In Stock,OTC / Non-Scheduled
+Sun Pharmaceutical Industries,Meronem 1g Injection,Meropenem IP 1000mg (IV Infusion),1 Single-Dose Vial,890.00,1245.00,Low Stock,Schedule H1
+USV Private Limited,Glycomet-SR 500,Metformin Hydrochloride 500mg (Sustained Release),Strip of 20 Tablets,34.80,48.50,In Stock,Schedule G
+Dr. Reddy's Laboratories,Atorva 20mg,Atorvastatin IP 20mg,Strip of 15 Tablets,152.00,212.80,In Stock,Schedule H
+Cipla Ltd,Azee 500,Azithromycin IP 500mg,Strip of 5 Tablets,94.60,131.95,Low Stock,Schedule H1
+Cipla Ltd,Emeset 2ml Injection,Ondansetron IP 2mg/ml (IV/IM),1 Ampoule (2 ml),9.85,13.78,In Stock,Schedule H
+Sanofi India Ltd,Lantus SoloStar Pen,Insulin Glargine 100 IU/ml (3ml Prefilled Pen),1 Prefilled Pen (3 ml),512.00,685.00,Out of Stock,Schedule H (Cold Chain)

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter QR &amp; Compliance Poster | Sri Siddheshwar Medicals</title>
+  <meta name="description" content="Printable A4/A5 billing counter QR code and statutory drug license display poster." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body style="background-color: var(--surface);">
+  <!-- Top Bar (Hidden when printing) -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-lockup">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name" id="qr-header-name">Sri Siddheshwar Medicals</span>
+          <span class="brand-sub" style="display:block;">Counter QR &amp; Compliance Poster Generator</span>
+        </span>
+      </a>
+
+      <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+        <a href="../index.html" class="btn btn-secondary btn-sm">&larr; Back to Pharmacy Site</a>
+        <button type="button" id="print-poster-btn" class="btn btn-primary btn-sm">Print / Save A4 PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:1.5rem; padding-bottom:2.5rem;">
+    <div class="qr-workspace">
+      <!-- Left Controls Panel (Hidden when printing) -->
+      <aside class="credential-card no-print">
+        <div class="credential-card-head">
+          <h3>Poster &amp; QR Settings</h3>
+          <span class="credential-seal">Print Ready</span>
+        </div>
+        <div class="credential-body">
+          <div>
+            <label for="qr-target-url" class="field-label">Live Website URL Encoded in QR</label>
+            <input id="qr-target-url" type="url" class="input-control" placeholder="https://your-pharmacy-domain.com" />
+            <p class="cell-sub">Auto-detected from current site URL. Replace with your live domain before laminating.</p>
+          </div>
+
+          <div>
+            <span class="field-label">Paper Size Layout</span>
+            <div class="segmented" style="width:100%;">
+              <button type="button" class="seg-btn active" data-paper="a4" style="flex:1;">A4 Counter Poster</button>
+              <button type="button" class="seg-btn" data-paper="a5" style="flex:1;">A5 Compact Tent</button>
+            </div>
+          </div>
+
+          <div style="display:grid; gap:0.55rem;">
+            <button type="button" id="print-poster-btn-2" class="btn btn-primary">Print / Save as PDF</button>
+            <button type="button" id="download-qr-png-btn" class="btn btn-secondary">Download High-Res QR (PNG)</button>
+            <button type="button" id="download-qr-svg-btn" class="btn btn-secondary">Download Vector QR (SVG)</button>
+          </div>
+
+          <div class="alert-box">
+            <strong>Tip for Billing Counter:</strong> Print on 250–300 GSM matte paper, laminate, and place beside the billing terminal so walk-in customers can verify your Drug License and check weekly medicine prices in seconds.
+          </div>
+        </div>
+      </aside>
+
+      <!-- Printable A4/A5 Counter Compliance Poster -->
+      <section aria-label="Printable Counter Compliance Poster">
+        <article id="poster-sheet" class="poster-sheet">
+          <div class="poster-header">
+            <div style="font-size:0.75rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--brand);" id="poster-type">
+              Licensed Hospital &amp; In-Patient Pharmacy
+            </div>
+            <h1 style="margin:0.25rem 0 0; font-size:1.75rem; font-weight:900; letter-spacing:-0.02em;" id="poster-pharmacy-name">
+              Sri Siddheshwar Medicals
+            </h1>
+            <p style="margin:0.25rem 0 0; font-size:0.9rem; color:var(--text-muted);" id="poster-tagline">
+              Trusted Hospital &amp; Clinical Healthcare • Genuine Medicines 24×7
+            </p>
+          </div>
+
+          <div style="text-align:center;">
+            <div style="display:inline-block; background:var(--brand); color:#ffffff; padding:0.35rem 1rem; border-radius:9999px; font-size:0.8125rem; font-weight:800; letter-spacing:0.04em; text-transform:uppercase;">
+              Scan QR for Live Medicine Stock, Prices &amp; License
+            </div>
+          </div>
+
+          <div class="poster-qr-frame">
+            <div id="poster-qr-container" class="poster-qr-box"></div>
+            <div style="margin-top:0.75rem; text-align:center;">
+              <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--text-subtle); font-weight:700;">
+                Official Verification URL
+              </div>
+              <div id="poster-url-display" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:0.85rem; font-weight:700; word-break:break-all; margin-top:0.15rem;"></div>
+            </div>
+          </div>
+
+          <div class="poster-compliance-grid">
+            <div class="poster-info-box">
+              <div class="license-label">Drug License Numbers</div>
+              <div style="font-weight:700; margin-top:0.2rem;" id="poster-form20">Form 20: KA-VJP-20-104829</div>
+              <div style="font-weight:700; margin-top:0.15rem;" id="poster-form21">Form 21: KA-VJP-21-104830</div>
+              <div style="font-size:0.75rem; color:var(--text-muted); margin-top:0.15rem;" id="poster-other">Form 20F: KA-VJP-20F-00412</div>
+            </div>
+
+            <div class="poster-info-box">
+              <div class="license-label">Registered Pharmacist In-Charge</div>
+              <div style="font-weight:800; margin-top:0.2rem;" id="poster-pharmacist-name">Ananya S. Patil</div>
+              <div style="font-size:0.75rem; color:var(--text-muted);" id="poster-pharmacist-qual">B.Pharm, M.Pharm</div>
+              <div style="font-weight:700; font-family:ui-monospace, monospace; margin-top:0.15rem;" id="poster-pharmacist-reg">Reg. No: KSPC-REG-48291</div>
+            </div>
+
+            <div class="poster-info-box">
+              <div class="license-label">Licensed Premises</div>
+              <div id="poster-address" style="margin-top:0.2rem;"></div>
+            </div>
+
+            <div class="poster-info-box">
+              <div class="license-label">Counter &amp; Emergency Contact</div>
+              <div style="font-weight:700; margin-top:0.2rem;" id="poster-phone"></div>
+              <div style="font-size:0.75rem; color:var(--text-muted); margin-top:0.15rem;" id="poster-hours"></div>
+            </div>
+          </div>
+
+          <div style="margin-top:1rem; padding-top:0.75rem; border-top:1px solid var(--border); font-size:0.74rem; color:var(--text-muted); text-align:center;">
+            <strong>Statutory Notice:</strong> Prescription drugs (Schedule H, H1, X) are dispensed strictly against a valid prescription from a Registered Medical Practitioner.
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="../pharmacy-config.js"></script>
+  <script src="../assets/qr.js"></script>
+  <script src="../assets/counter-qr.js"></script>
+</body>
+</html>

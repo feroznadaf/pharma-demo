@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Siddheshwar Medicals | Verified Pharmacy License &amp; Live Medicine Stock</title>
+  <meta name="description" content="Official pharmacy compliance portal, drug license verification, registered pharmacist details, and weekly medicine stock &amp; price directory." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       A. TOP COMPLIANCE STRIP (Visible immediately on QR scan in <2 seconds)
+       ====================================================================== -->
+  <div class="compliance-strip" role="region" aria-label="Statutory License Verification Summary">
+    <div class="container compliance-strip-inner">
+      <div class="strip-badges">
+        <span class="strip-item">
+          <span class="strip-dot" aria-hidden="true"></span>
+          <strong id="strip-pharmacy-name">Sri Siddheshwar Medicals</strong>
+        </span>
+        <span class="strip-pill" id="strip-form20">Form 20: KA-VJP-20-104829</span>
+        <span class="strip-pill" id="strip-form21">Form 21: KA-VJP-21-104830</span>
+      </div>
+      <div class="strip-item">
+        <span>Last Stock Updated:</span>
+        <strong id="strip-last-updated">Tuesday, 29 December 2026</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Mobile-First Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name" id="header-pharmacy-name">Sri Siddheshwar Medicals</span>
+          <span class="brand-sub" id="header-pharmacy-type" style="display:block;">Hospital &amp; In-Patient Pharmacy</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#stock-directory" class="nav-link">Medicine Stock</a>
+        <a href="#compliance-verification" class="nav-link">License &amp; Pharmacist</a>
+        <a href="counter-qr/" class="nav-link">Counter QR Poster</a>
+        <a id="header-call-btn" href="tel:+919845012345" class="btn btn-primary btn-sm">Call Pharmacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with Instant Counter Quick Actions -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow" id="hero-type-badge">Licensed Hospital &amp; In-Patient Pharmacy</span>
+          <h1 class="hero-title" id="hero-pharmacy-name">Sri Siddheshwar Medicals</h1>
+          <p class="hero-subtitle" id="hero-tagline">
+            Trusted Hospital &amp; Clinical Healthcare • Genuine Medicines 24×7
+          </p>
+
+          <div class="hero-actions">
+            <a href="#stock-directory" id="cta-check-stock" class="btn btn-primary btn-full-mobile">
+              Check Medicine Stock
+            </a>
+            <a href="#compliance-verification" class="btn btn-secondary">
+              View License &amp; Pharmacist
+            </a>
+            <a id="hero-whatsapp-btn" href="https://wa.me/919845012345" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              WhatsApp Pharmacy
+            </a>
+            <a id="hero-call-btn" href="tel:+919845012345" class="btn btn-secondary">
+              Call Desk
+            </a>
+          </div>
+        </div>
+
+        <!-- Immediate Verification Snapshot Card -->
+        <aside class="quick-verify-box" aria-label="Counter Quick Verification">
+          <h2 class="quick-verify-title">Statutory Quick Verification</h2>
+          <div class="quick-verify-list">
+            <div class="qv-row">
+              <span class="qv-label">Reg. Pharmacist</span>
+              <span class="qv-val" id="qv-pharmacist">Ananya S. Patil</span>
+            </div>
+            <div class="qv-row">
+              <span class="qv-label">Council Reg. No.</span>
+              <span class="qv-val" id="qv-reg-no">KSPC-REG-48291</span>
+            </div>
+            <div class="qv-row">
+              <span class="qv-label">Form 20 / Form 21</span>
+              <span class="qv-val" id="qv-licenses">KA-VJP-20-104829 / 21-104830</span>
+            </div>
+            <div class="qv-row">
+              <span class="qv-label">Operating Hours</span>
+              <span class="qv-val" id="qv-hours">24 Hours (In-Patient)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         C. WEEKLY MEDICINE STOCK & PRICE DIRECTORY (Interactive & Searchable)
+         ==================================================================== -->
+    <section id="stock-directory" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" id="directory-kicker">Hospital &amp; In-Patient Inventory</p>
+            <h2 class="section-title">Weekly Medicine Stock &amp; Price Directory</h2>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.6rem;">
+            <div class="stock-updated-banner" id="stock-updated-banner">
+              <span aria-hidden="true">&#10003;</span>
+              <span>Stock Last Updated On: <strong id="stock-updated-date">Tuesday, 29 December 2026</strong></span>
+            </div>
+            <button type="button" id="open-admin-btn" class="btn btn-secondary btn-sm">
+              Staff Stock Update
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Search & Filter Bar -->
+        <div class="toolbar-card" role="search">
+          <div class="search-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <label for="medicine-search" class="sr-only">Search medicines by brand name, generic salt, or manufacturer</label>
+            <input
+              id="medicine-search"
+              type="search"
+              class="search-input"
+              placeholder="Search by Brand Name, Generic / Salt, or Manufacturer (e.g., Augmentin, Paracetamol, Cipla)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clear-search-btn" class="search-clear" aria-label="Clear search">&times;</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Availability filter">
+            <button type="button" class="seg-btn active" data-filter="all">All Items</button>
+            <button type="button" class="seg-btn" data-filter="in-stock">In Stock Only</button>
+          </div>
+
+          <div id="pharmacy-mode-pill" class="strip-pill" style="background:var(--surface-alt); color:var(--text); border-color:var(--border);">
+            Mode: Hospital (PTR &amp; PTC)
+          </div>
+        </div>
+
+        <div class="directory-meta">
+          <span id="results-count">Loading medicines...</span>
+          <span id="data-source-note">Source: <code>medicines.json</code></span>
+        </div>
+
+        <!-- Desktop / Tablet Table View -->
+        <div class="desktop-table-wrap">
+          <table class="stock-table" aria-describedby="results-count">
+            <thead id="stock-table-head"></thead>
+            <tbody id="stock-table-body"></tbody>
+          </table>
+        </div>
+
+        <!-- Mobile Scannable Cards View (Zero Horizontal Scroll) -->
+        <div class="mobile-cards" id="stock-mobile-cards" aria-live="polite"></div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state" id="stock-empty-state" style="display:none;">
+          <p style="margin:0 0 0.5rem; font-weight:700; color:var(--text);">No matching medicines found</p>
+          <p style="margin:0 0 0.9rem; font-size:0.875rem;">Try searching by salt/generic name or clear the "In Stock Only" filter.</p>
+          <button type="button" id="reset-filters-btn" class="btn btn-secondary btn-sm">Reset Search &amp; Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         B. STATUTORY COMPLIANCE & PHARMACIST VERIFICATION CARD
+         ==================================================================== -->
+    <section id="compliance-verification" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Statutory Transparency</p>
+            <h2 class="section-title">Official Licensing &amp; Pharmacist Verification</h2>
+          </div>
+          <a href="counter-qr/" class="btn btn-secondary btn-sm">Open Counter QR &amp; Print Poster &rarr;</a>
+        </div>
+
+        <div class="credential-grid">
+          <!-- Drug License Credential Card -->
+          <article class="credential-card">
+            <div class="credential-card-head">
+              <h3>Statutory Drug License Credentials</h3>
+              <span class="credential-seal">Drugs &amp; Cosmetics Act Compliant</span>
+            </div>
+            <div class="credential-body">
+              <div>
+                <div class="license-label">Licensed Pharmacy Name &amp; Premises</div>
+                <div style="font-weight:800; font-size:1.05rem; margin-top:0.15rem;" id="comp-pharmacy-name">Sri Siddheshwar Medicals</div>
+                <div style="color:var(--text-muted); font-size:0.875rem; margin-top:0.2rem;" id="comp-address">
+                  Ground Floor, Sri Siddheshwar Hospital Annexe, 42 Station Road, Vijayapura, Karnataka – 586101
+                </div>
+                <div style="margin-top:0.5rem; display:flex; flex-wrap:wrap; gap:0.65rem; font-size:0.8125rem;">
+                  <a id="comp-maps-link" href="https://maps.google.com/?q=Vijayapura+Karnataka+586101" target="_blank" rel="noopener noreferrer" style="color:var(--brand); font-weight:700;">
+                    Open in Google Maps &rarr;
+                  </a>
+                  <span style="color:var(--text-subtle);" id="comp-hours">Mon–Sun: 24 Hours (In-Patient)</span>
+                </div>
+              </div>
+
+              <div class="license-grid">
+                <div class="license-box">
+                  <div class="license-label">License Holder / Proprietor</div>
+                  <div style="font-weight:700; margin-top:0.2rem;" id="comp-holder-name">Dr. Rajeshwari M. Kulkarni</div>
+                  <div class="cell-sub" id="comp-gstin">GSTIN: 29AABCS1429B1Z5</div>
+                </div>
+
+                <div class="license-box">
+                  <div class="license-label" id="comp-form20-label">Form 20 (Retail Drug License)</div>
+                  <div class="license-number" id="comp-form20-num">KA-VJP-20-104829</div>
+                  <div class="license-valid">
+                    <span id="comp-form20-valid">Valid until 31 Dec 2028</span>
+                    <span class="status-badge status-in-stock" id="comp-form20-status">Active</span>
+                  </div>
+                </div>
+
+                <div class="license-box">
+                  <div class="license-label" id="comp-form21-label">Form 21 (Biologicals &amp; Schedule C/C1)</div>
+                  <div class="license-number" id="comp-form21-num">KA-VJP-21-104830</div>
+                  <div class="license-valid">
+                    <span id="comp-form21-valid">Valid until 31 Dec 2028</span>
+                    <span class="status-badge status-in-stock" id="comp-form21-status">Active</span>
+                  </div>
+                </div>
+
+                <div class="license-box">
+                  <div class="license-label" id="comp-other-label">Form 20F / Hospital Dispensing</div>
+                  <div class="license-number" id="comp-other-num">KA-VJP-20F-00412</div>
+                  <div class="license-valid">
+                    <span id="comp-other-valid">Valid until 31 Dec 2028</span>
+                    <span class="status-badge status-in-stock" id="comp-other-status">Active</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Registered Pharmacist Card -->
+          <article class="credential-card pharmacist-card">
+            <div class="credential-card-head">
+              <h3>Registered Pharmacist In-Charge</h3>
+              <span class="credential-seal">On-Duty Verification</span>
+            </div>
+            <div class="credential-body">
+              <!-- Replace assets/pharmacist-placeholder.svg in pharmacy-config.js with your pharmacist photo -->
+              <div class="pharmacist-profile">
+                <img
+                  id="comp-pharmacist-photo"
+                  src="assets/pharmacist-placeholder.svg"
+                  alt="Registered Pharmacist Portrait"
+                  class="pharmacist-photo"
+                  width="88"
+                  height="88"
+                />
+                <div>
+                  <div style="font-size:1.125rem; font-weight:800; color:var(--text);" id="comp-pharmacist-name">Ananya S. Patil</div>
+                  <div style="font-size:0.875rem; color:var(--text-muted); font-weight:600;" id="comp-pharmacist-qual">B.Pharm, M.Pharm (Clinical Pharmacy)</div>
+                  <span class="verified-pill" id="comp-pharmacist-badge">&#10003; Verified Registered Pharmacist</span>
+                </div>
+              </div>
+
+              <div class="license-box">
+                <div class="license-label">State Pharmacy Council Registration Number</div>
+                <div class="license-number" id="comp-pharmacist-reg">KSPC-REG-48291</div>
+                <div class="cell-sub" id="comp-pharmacist-council">Karnataka State Pharmacy Council</div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:0.6rem; padding-top:0.25rem;">
+                <a id="comp-call-link" href="tel:+919845012345" class="btn btn-primary btn-sm" style="flex:1;">Call Pharmacist Desk</a>
+                <a id="comp-email-link" href="mailto:care@srisiddheshwarmedicals.in" class="btn btn-secondary btn-sm" style="flex:1;">Email Pharmacy</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       E. FOOTER WITH STATUTORY DISCLAIMER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading" id="footer-pharmacy-name">Sri Siddheshwar Medicals</h3>
+          <p style="margin:0 0 0.5rem;" id="footer-address">
+            Ground Floor, Sri Siddheshwar Hospital Annexe, 42 Station Road, Vijayapura, Karnataka – 586101
+          </p>
+          <p style="margin:0;" id="footer-hours">Mon–Sun: 24 Hours (In-Patient &amp; Emergency)</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Drug Licenses &amp; Pharmacist</h3>
+          <p style="margin:0 0 0.35rem;" id="footer-licenses">Form 20: KA-VJP-20-104829 • Form 21: KA-VJP-21-104830</p>
+          <p style="margin:0 0 0.35rem;" id="footer-pharmacist">Registered Pharmacist: Ananya S. Patil (KSPC-REG-48291)</p>
+          <p style="margin:0;" id="footer-gstin">GSTIN: 29AABCS1429B1Z5</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Emergency &amp; Counter Tools</h3>
+          <p style="margin:0 0 0.45rem;">
+            Emergency Contact: <a id="footer-emergency" href="tel:+919845099108" style="color:#ffffff; font-weight:700;">+91 98450 99108</a>
+          </p>
+          <p style="margin:0 0 0.45rem;">
+            <a href="counter-qr/" style="color:#5eead4; font-weight:600;">Billing Counter QR &amp; Print Poster &rarr;</a>
+          </p>
+          <p style="margin:0;">
+            <button type="button" id="footer-admin-btn" style="background:none; border:none; padding:0; color:#94a3b8; cursor:pointer; text-decoration:underline; font-size:0.8125rem;">
+              Staff Weekly Stock Manager
+            </button>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer" role="note">
+        <strong>Statutory Disclaimer:</strong> Prescription drugs (Schedule H, H1, X) are dispensed strictly against a valid prescription from a Registered Medical Practitioner.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       STAFF WEEKLY STOCK UPDATE MODAL (CSV Upload / JSON Editor / Export)
+       ====================================================================== -->
+  <div id="admin-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <h2 id="admin-modal-title" style="margin:0; font-size:1.05rem;">Weekly Stock Update Manager</h2>
+          <p style="margin:0.15rem 0 0; font-size:0.78rem; color:var(--text-subtle);">
+            Upload CSV/JSON or edit stock directly, then export <code>medicines.json</code> to deploy weekly.
+          </p>
+        </div>
+        <button type="button" id="close-admin-btn" class="btn btn-secondary btn-sm" aria-label="Close modal">Close</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Passcode Lock Gate -->
+        <div id="admin-lock-screen">
+          <label for="admin-passcode-input" class="field-label">Enter Staff Passcode (default in <code>pharmacy-config.js</code>: <code>pharma2026</code>)</label>
+          <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+            <input id="admin-passcode-input" type="password" class="input-control" style="flex:1; min-width:200px;" placeholder="Enter staff passcode..." />
+            <button type="button" id="unlock-admin-btn" class="btn btn-primary">Unlock Editor</button>
+          </div>
+          <p id="admin-lock-error" class="alert-box error" style="display:none; margin-top:0.75rem;"></p>
+        </div>
+
+        <!-- Unlocked Editor -->
+        <div id="admin-editor-screen" style="display:none; gap:1rem;">
+          <div id="admin-feedback" class="alert-box" style="display:none;"></div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.85rem;">
+            <div>
+              <label for="admin-updated-date" class="field-label">Stock Last Updated Date</label>
+              <input id="admin-updated-date" type="date" class="input-control" />
+            </div>
+            <div>
+              <label for="admin-file-input" class="field-label">Import Weekly <code>stock.csv</code> or <code>medicines.json</code></label>
+              <input id="admin-file-input" type="file" accept=".csv,.json,text/csv,application/json" class="input-control" />
+            </div>
+          </div>
+
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.35rem;">
+              <label for="admin-json-textarea" class="field-label" style="margin:0;">Live Inventory JSON Preview &amp; Editor</label>
+              <a href="stock-template.csv" download="stock-template.csv" style="font-size:0.78rem; color:var(--brand); font-weight:700;">Download CSV Template</a>
+            </div>
+            <textarea id="admin-json-textarea" class="textarea-control" spellcheck="false"></textarea>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.6rem; justify-content:space-between;">
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+              <button type="button" id="apply-admin-btn" class="btn btn-primary btn-sm">Apply &amp; Preview Locally</button>
+              <button type="button" id="download-json-btn" class="btn btn-secondary btn-sm">Download medicines.json</button>
+            </div>
+            <button type="button" id="reset-local-btn" class="btn btn-secondary btn-sm">Reset to Server File</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Centralized Configuration & Main Application Script -->
+  <script src="pharmacy-config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

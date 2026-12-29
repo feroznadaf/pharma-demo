@@ -1,0 +1,118 @@
+{
+  "lastUpdated": "2026-12-29",
+  "lastUpdatedDisplay": "Tuesday, 29 December 2026",
+  "updatedBy": "Ananya S. Patil (Reg. Pharmacist)",
+  "notes": "Weekly hospital & in-patient stock audit. Replace this file weekly or use the Staff Stock Update modal to export an updated medicines.json.",
+  "medicines": [
+    {
+      "id": "MED-001",
+      "manufacturer": "GlaxoSmithKline (GSK)",
+      "brandName": "Augmentin 625 Duo",
+      "genericName": "Amoxycillin 500mg + Clavulanic Acid 125mg",
+      "packSize": "Strip of 10 Tablets",
+      "ptr": 158.40,
+      "ptc": 223.17,
+      "status": "In Stock",
+      "schedule": "Schedule H"
+    },
+    {
+      "id": "MED-002",
+      "manufacturer": "Alkem Laboratories",
+      "brandName": "Pan-D Capsule PR",
+      "genericName": "Pantoprazole 40mg + Domperidone 30mg SR",
+      "packSize": "Strip of 15 Capsules",
+      "ptr": 146.50,
+      "ptc": 204.00,
+      "status": "In Stock",
+      "schedule": "Schedule H"
+    },
+    {
+      "id": "MED-003",
+      "manufacturer": "Aristo Pharmaceuticals",
+      "brandName": "Monocef 1g Injection",
+      "genericName": "Ceftriaxone Sodium IP 1000mg (IV/IM)",
+      "packSize": "1 Vial + 10ml Sterile Water",
+      "ptr": 48.20,
+      "ptc": 67.59,
+      "status": "In Stock",
+      "schedule": "Schedule H1"
+    },
+    {
+      "id": "MED-004",
+      "manufacturer": "Micro Labs Ltd",
+      "brandName": "Dolo-650",
+      "genericName": "Paracetamol IP 650mg",
+      "packSize": "Strip of 15 Tablets",
+      "ptr": 24.10,
+      "ptc": 33.76,
+      "status": "In Stock",
+      "schedule": "OTC / Non-Scheduled"
+    },
+    {
+      "id": "MED-005",
+      "manufacturer": "Sun Pharmaceutical Industries",
+      "brandName": "Meronem 1g Injection",
+      "genericName": "Meropenem IP 1000mg (IV Infusion)",
+      "packSize": "1 Single-Dose Vial",
+      "ptr": 890.00,
+      "ptc": 1245.00,
+      "status": "Low Stock",
+      "schedule": "Schedule H1"
+    },
+    {
+      "id": "MED-006",
+      "manufacturer": "USV Private Limited",
+      "brandName": "Glycomet-SR 500",
+      "genericName": "Metformin Hydrochloride 500mg (Sustained Release)",
+      "packSize": "Strip of 20 Tablets",
+      "ptr": 34.80,
+      "ptc": 48.50,
+      "status": "In Stock",
+      "schedule": "Schedule G"
+    },
+    {
+      "id": "MED-007",
+      "manufacturer": "Dr. Reddy's Laboratories",
+      "brandName": "Atorva 20mg",
+      "genericName": "Atorvastatin IP 20mg",
+      "packSize": "Strip of 15 Tablets",
+      "ptr": 152.00,
+      "ptc": 212.80,
+      "status": "In Stock",
+      "schedule": "Schedule H"
+    },
+    {
+      "id": "MED-008",
+      "manufacturer": "Cipla Ltd",
+      "brandName": "Azee 500",
+      "genericName": "Azithromycin IP 500mg",
+      "packSize": "Strip of 5 Tablets",
+      "ptr": 94.60,
+      "ptc": 131.95,
+      "status": "Low Stock",
+      "schedule": "Schedule H1"
+    },
+    {
+      "id": "MED-009",
+      "manufacturer": "Cipla Ltd",
+      "brandName": "Emeset 2ml Injection",
+      "genericName": "Ondansetron IP 2mg/ml (IV/IM)",
+      "packSize": "1 Ampoule (2 ml)",
+      "ptr": 9.85,
+      "ptc": 13.78,
+      "status": "In Stock",
+      "schedule": "Schedule H"
+    },
+    {
+      "id": "MED-010",
+      "manufacturer": "Sanofi India Ltd",
+      "brandName": "Lantus SoloStar Pen",
+      "genericName": "Insulin Glargine 100 IU/ml (3ml Prefilled Pen)",
+      "packSize": "1 Prefilled Pen (3 ml)",
+      "ptr": 512.00,
+      "ptc": 685.00,
+      "status": "Out of Stock",
+      "schedule": "Schedule H (Cold Chain)"
+    }
+  ]
+}
